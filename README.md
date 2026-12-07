@@ -1065,7 +1065,7 @@ We welcome contributions from the community!
     - Yuke Wang, Benlei Cui, Shen Pang, Xuemei Dong, Longtao Huang, Hui Xue, Yuwen Zhai, Junjie Li, Jingqun Tang, Haiwen Hong
     - 🏛️ Institutions: Alibaba Group, Zhejiang Gongshang University, Jinshengyuliang AI
     - 📅 Date: October 14, 2026
-    - 📑 Publisher: NeurIPS 2026 (Poster)
+    - 📑 Publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
     - 💻 Env: [General GUI]
     - 🔑 Key: [benchmark], [safety], [security], [prompt injection], [visual semantic hijacking]
     - 📖 TLDR: Presents MMA-SafetyBench, a safety benchmark assessing Visual Semantic Hijacking in multimodal agents through 1,083 adversarial trajectories spanning web automation, desktop GUI, mobile navigation, and document tasks.
@@ -1713,7 +1713,7 @@ We welcome contributions from the community!
     - Shaoqing Zhang, Kehai Chen, Xuefeng Bai, Zhuosheng Zhang, Pengfei Zhang, Yang Xiang, Min Zhang
     - 🏛️ Institutions: HIT-Shenzhen, Pengcheng Laboratory, SJTU
     - 📅 Date: September 28, 2026
-    - 📑 Publisher: NeurIPS 2026 (Poster)
+    - 📑 Publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
     - 💻 Env: [Mobile], [Web]
     - 🔑 Key: [GUITAR], [failure analysis], [state transition graph], [offline evaluation], [AndroidControl], [Mind2Web]
     - 📖 TLDR: GUITAR is a state-centric diagnostic framework that maps visually diverse screens to shared functional states in a State Transition Graph and analyzes GUI-agent failures over states and transitions. On AndroidControl and Mind2Web it finds that 60.4% of failures occur in 20% of states, and bottleneck-targeted guidance improves success rate.
@@ -2343,7 +2343,7 @@ We welcome contributions from the community!
     - Yixiong Xiao, Lang An, Hucheng Yang, Pinxue Ma, Yongquan Chen, Jingjia Cao, Yusai Zhao, Ting Wang, Ting Liu, Siqi Bao, Jingbo Zhou, Hua Wu
     - 🏛️ Institutions: Baidu Inc., Ningxia Electric Power Engineering Co., Ltd.
     - 📅 Date: September 02, 2026
-    - 📑 Publisher: EMNLP 2026 (System Demonstrations)
+    - 📑 Publisher: EMNLP 2026 System Demonstrations
     - 💻 Env: [Desktop]
     - 🔑 Key: [framework], [standard operating procedures], [human demonstrations], [OmegaUse-SOP]
     - 📖 TLDR: OmegaUse-SOP is a human-in-the-loop system that turns demonstrations of professional computer use into standard operating procedures for GUI agents, targeting domain-specific workflows with implicit knowledge and software-specific conventions.
@@ -2946,7 +2946,7 @@ We welcome contributions from the community!
     - Zhichao Yang, Yuanze Hu, Haojie Hao, Longkun Hao, Dongshuo Huang, Hongyu Lin, Gen Li, Lanqing Hong, Yihang Lou, Yan Bai
     - 🏛️ Institutions: Beihang University, Northwestern Polytechnical University, ISCAS, NUS, PKU
     - 📅 Date: June 03, 2026
-    - 📑 Publisher: NeurIPS 2026 (Poster)
+    - 📑 Publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
     - 💻 Env: [Mobile]
     - 🔑 Key: [mobile agent], [latent reasoning], [generative world model], [AndroidWorld], [AndroidControl]
     - 📖 TLDR: Transfers explicit chains-of-thought into continuous latent reasoning states coupled with a generative world-model objective predicting future screenshots, matching explicit CoT performance on AndroidWorld and AndroidControl with 3-5x lower decoded token costs.
@@ -3117,7 +3117,7 @@ We welcome contributions from the community!
     - Michito Takeshita, Takuro Kawada, Takumi Ohashi, Shunsuke Kitada, Hitoshi Iyatomi
     - 🏛️ Institutions: Hosei University
     - 📅 Date: May 01, 2026
-    - 📑 Publisher: ACL 2026 (Student Research Workshop)
+    - 📑 Publisher: ACL 2026 Student Research Workshop
     - 💻 Env: [Desktop]
     - 🔑 Key: [accessibility tree], [observation compression], [efficiency], [A11y-Compressor]
     - 📖 TLDR: A11y-Compressor reformats linearized accessibility-tree observations into compact, structured representations for GUI agents, addressing the cost and noise of raw a11y trees. The compression cuts input tokens to 22% of the original while improving OSWorld task success rate by an average of 5.1 percentage points.
@@ -4332,7 +4332,7 @@ We welcome contributions from the community!
     - Tianyu Chen, Chujia Hu, Ge Gao, Ruofeng Yu, Yao Lu
     - 🏛️ Institutions: ShanghaiTech University, Shanghai AI Laboratory, Rice University
     - 📅 Date: February 03, 2026
-    - 📑 Publisher: NeurIPS 2026 (Poster)
+    - 📑 Publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
     - 💻 Env: [General GUI]
     - 🔑 Key: [benchmark], [safety], [MCP], [long-horizon planning], [LPS-Bench]
     - 📖 TLDR: LPS-Bench is a benchmark evaluating the planning-time safety awareness of MCP-based computer-use agents under long-horizon tasks, covering 65 scenarios across 7 task domains and 9 risk types with both benign and adversarial interactions, revealing substantial safety deficiencies in existing agents.
@@ -4490,7 +4490,7 @@ We welcome contributions from the community!
     - 🔑 Key: [benchmark], [chinese benchmark], [long-horizon tasks], [noise robustness], [auto-evaluation], [MobileBench-OL]
     - 📖 TLDR: MobileBench-OL benchmarks mobile GUI agents on 1,080 online tasks from 80 Chinese apps. It extends evaluation beyond instruction following to long-horizon execution, reasoning and exploration, and robustness to real-world noise, and pairs the benchmark with an automatic evaluation pipeline that supports environment reset.
 
-- [OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks](https://arxiv.org/abs/2601.20650)
+- [OS-Marathon: Benchmarking Computer-Use Agents on Vast-Horizon, Repetitive Tasks](https://arxiv.org/abs/2601.20650)
     - Jing Wu, Daphne Barretto, Yiye Chen, Nicholas Gydé, Yanan Jian, Yuhang He, Vibhav Vineet
     - 🏛️ Institutions: Oxford, Microsoft, Georgia Tech
     - 📅 Date: January 28, 2026

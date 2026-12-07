@@ -3035,15 +3035,26 @@
     code: https://github.com/SkillShift-Bench/SkillShift-Bench
     publisher_page: https://aclanthology.org/2026.emnlp-main.1952/
   bibtex: |-
-    @inproceedings{chen2026skillshiftbench,
-      title = {SkillShift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents},
-      author = {Bo-Yu Chen and Zhi Zhou and Yu-Feng Li},
-      year = {2026},
-      booktitle = {EMNLP 2026},
-      eprint = {2610.33528},
-      archivePrefix = {arXiv},
-      url = {https://arxiv.org/abs/2610.33528}
+    @inproceedings{chen-etal-2026-skillshift,
+        title = "{S}kill{S}hift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents",
+        author = "Chen, Bo-Yu  and
+          Zhou, Zhi  and
+          Li, Yu-Feng",
+        editor = "Lee, Hung-Yi  and
+          Dev, Sunipa  and
+          Li, Junyi Jessy  and
+          Elliott, Desmond",
+        booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        month = oct,
+        year = "2026",
+        address = "Budapest, Hungary",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2026.emnlp-main.1952/",
+        doi = "10.18653/2026.emnlp-main.1952",
+        pages = "44392--44461",
+        ISBN = "979-8-89176-459-0"
     }
+  bibtex_confirmed: true
 - title: 'Correct Answers, Closed Gates: SolveBind for GUI Agents at the Verification Barrier'
   link: https://arxiv.org/abs/2610.32223
   authors:
@@ -4421,7 +4432,7 @@
   - Zhejiang Gongshang University
   - Jinshengyuliang AI
   date: '2026-10-14'
-  publisher: NeurIPS 2026 (Poster)
+  publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
   envs:
   - General GUI
   keywords:
@@ -4441,7 +4452,7 @@
       title = {MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation},
       author = {Yuke Wang and Benlei Cui and Shen Pang and Xuemei Dong and Longtao Huang and Hui Xue and Yuwen Zhai and Junjie Li and Jingqun Tang and Haiwen Hong},
       year = {2026},
-      booktitle = {NeurIPS 2026},
+      booktitle = {NeurIPS 2026 Evaluations & Datasets Track},
       eprint = {2610.19384},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.19384}
@@ -7290,7 +7301,7 @@
   - Pengcheng Laboratory
   - SJTU
   date: '2026-09-28'
-  publisher: NeurIPS 2026 (Poster)
+  publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
   envs:
   - Mobile
   - Web
@@ -7313,7 +7324,7 @@
       title = {GUITAR: Structured Failure Diagnosis of GUI Agents via State Transitions},
       author = {Shaoqing Zhang and Kehai Chen and Xuefeng Bai and Zhuosheng Zhang and Pengfei Zhang and Yang Xiang and Min Zhang},
       year = {2026},
-      booktitle = {NeurIPS 2026},
+      booktitle = {NeurIPS 2026 Evaluations & Datasets Track},
       eprint = {2609.34113},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.34113}
@@ -10067,7 +10078,7 @@
   - Baidu Inc.
   - Ningxia Electric Power Engineering Co., Ltd.
   date: '2026-09-02'
-  publisher: EMNLP 2026 (System Demonstrations)
+  publisher: EMNLP 2026 System Demonstrations
   envs:
   - Desktop
   keywords:
@@ -10086,7 +10097,7 @@
       title = {OmegaUse-SOP: SOP Engineering for Professional Computer Use from Human Demonstrations},
       author = {Yixiong Xiao and Lang An and Hucheng Yang and Pinxue Ma and Yongquan Chen and Jingjia Cao and Yusai Zhao and Ting Wang and Ting Liu and Siqi Bao and Jingbo Zhou and Hua Wu},
       year = {2026},
-      booktitle = {EMNLP 2026},
+      booktitle = {EMNLP 2026 System Demonstrations},
       eprint = {2609.02149},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.02149}
@@ -12791,7 +12802,7 @@
   - NUS
   - PKU
   date: '2026-06-03'
-  publisher: NeurIPS 2026 (Poster)
+  publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
   envs:
   - Mobile
   keywords:
@@ -12811,7 +12822,7 @@
       title = {MIRAGE: Mobile Agents with Implicit Reasoning and Generative World Models},
       author = {Zhichao Yang and Yuanze Hu and Haojie Hao and Longkun Hao and Dongshuo Huang and Hongyu Lin and Gen Li and Lanqing Hong and Yihang Lou and Yan Bai},
       year = {2026},
-      booktitle = {NeurIPS 2026},
+      booktitle = {NeurIPS 2026 Evaluations & Datasets Track},
       eprint = {2606.04627},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2606.04627}
@@ -13555,7 +13566,7 @@
   institutions:
   - Hosei University
   date: '2026-05-01'
-  publisher: ACL 2026 (Student Research Workshop)
+  publisher: ACL 2026 Student Research Workshop
   envs:
   - Desktop
   keywords:
@@ -13575,7 +13586,7 @@
       title = {A11y-Compressor: A Framework for Enhancing the Efficiency of GUI Agent Observations through Visual Context Reconstruction and Redundancy Reduction},
       author = {Michito Takeshita and Takuro Kawada and Takumi Ohashi and Shunsuke Kitada and Hitoshi Iyatomi},
       year = {2026},
-      booktitle = {ACL 2026},
+      booktitle = {ACL 2026 Student Research Workshop},
       eprint = {2605.00551},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.00551}
@@ -19167,7 +19178,7 @@
   - Shanghai AI Laboratory
   - Rice University
   date: '2026-02-03'
-  publisher: NeurIPS 2026 (Poster)
+  publisher: NeurIPS 2026 Evaluations & Datasets Track (Poster)
   envs:
   - General GUI
   keywords:
@@ -19188,7 +19199,7 @@
       title = {LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios},
       author = {Tianyu Chen and Chujia Hu and Ge Gao and Ruofeng Yu and Yao Lu},
       year = {2026},
-      booktitle = {NeurIPS 2026},
+      booktitle = {NeurIPS 2026 Evaluations & Datasets Track},
       eprint = {2602.03255},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2602.03255}
@@ -19930,7 +19941,7 @@
       ISBN = "979-8-89176-395-1"
     }
   bibtex_confirmed: true
-- title: 'OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks'
+- title: 'OS-Marathon: Benchmarking Computer-Use Agents on Vast-Horizon, Repetitive Tasks'
   link: https://arxiv.org/abs/2601.20650
   authors:
   - Jing Wu
@@ -19963,7 +19974,7 @@
     publisher_page: https://aclanthology.org/2026.emnlp-main.2493/
   bibtex: |-
     @inproceedings{wu2026osmarathon,
-      title = {OS-Marathon: Benchmarking Computer-Use Agents on Long-Horizon Repetitive Tasks},
+      title = {OS-Marathon: Benchmarking Computer-Use Agents on Vast-Horizon, Repetitive Tasks},
       author = {Jing Wu and Daphne Barretto and Yiye Chen and Nicholas Gydé and Yanan Jian and Yuhang He and Vibhav Vineet},
       year = {2026},
       booktitle = {EMNLP 2026},
@@ -28291,7 +28302,7 @@
   institutions:
   - CMU
   date: '2025-04-30'
-  publisher: NAACL 2025 (System Demonstrations)
+  publisher: NAACL 2025 System Demonstrations
   envs:
   - Web
   keywords:
@@ -28310,7 +28321,7 @@
       title = {CowPilot: A Framework for Autonomous and Human-Agent Collaborative Web Navigation},
       author = {Faria Huq and Zora Zhiruo Wang and Frank F. Xu and Tianyue Ou and Shuyan Zhou and Jeffrey P. Bigham and Graham Neubig},
       year = {2025},
-      booktitle = {NAACL 2025 (System Demonstrations)},
+      booktitle = {NAACL 2025 System Demonstrations},
       url = {https://aclanthology.org/2025.naacl-demo.17/}
     }
   bibtex_confirmed: false
@@ -28337,7 +28348,7 @@
   - SJTU AI Institute
   - SJTU
   date: '2025-04-30'
-  publisher: NAACL 2025 (System Demonstrations)
+  publisher: NAACL 2025 System Demonstrations
   envs:
   - Mobile
   keywords:
@@ -28357,7 +28368,7 @@
       title = {MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation},
       author = {Zichen Zhu and Hao Tang and Yansi Li and Dingye Liu and Hongshen Xu and Kunyao Lan and Danyang Zhang and Yixuan Jiang and Hao Zhou and Chenrun Wang and Situo Zhang and Liangtai Sun and Yixiao Wang and Yuheng Sun and Lu Chen and Kai Yu},
       year = {2025},
-      booktitle = {NAACL 2025 (System Demonstrations)},
+      booktitle = {NAACL 2025 System Demonstrations},
       url = {https://aclanthology.org/2025.naacl-demo.43/}
     }
   bibtex_confirmed: false
